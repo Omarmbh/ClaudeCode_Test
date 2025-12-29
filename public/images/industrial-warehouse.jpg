@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="warehouseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#63B3ED;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EBF8FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#warehouseGrad)"/>
+  <rect x="50" y="250" width="250" height="200" fill="#E2E8F0" rx="5"/>
+  <rect x="320" y="250" width="250" height="200" fill="#E2E8F0" rx="5"/>
+  <rect x="590" y="250" width="160" height="200" fill="#E2E8F0" rx="5"/>
+  <rect x="80" y="280" width="50" height="80" fill="#D69E2E"/>
+  <rect x="160" y="280" width="50" height="80" fill="#D69E2E"/>
+  <rect x="350" y="280" width="50" height="80" fill="#D69E2E"/>
+  <rect x="430" y="280" width="50" height="80" fill="#D69E2E"/>
+  <polygon points="175,250 50,250 50,220 175,190" fill="#718096"/>
+  <polygon points="445,250 320,250 320,220 445,190" fill="#718096"/>
+  <rect x="0" y="500" width="800" height="100" fill="#1A202C"/>
+  <text x="400" y="540" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" text-anchor="middle">Industrial Warehouse Complex</text>
+</svg>

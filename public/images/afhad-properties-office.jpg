@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="propSkyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#63B3ED;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EBF8FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#propSkyGrad)"/>
+  <rect x="200" y="400" width="1520" height="400" fill="#F7FAFC" rx="10"/>
+  <rect x="250" y="450" width="200" height="300" fill="#E2E8F0"/>
+  <rect x="500" y="450" width="200" height="300" fill="#E2E8F0"/>
+  <rect x="750" y="450" width="200" height="300" fill="#E2E8F0"/>
+  <rect x="1000" y="450" width="200" height="300" fill="#E2E8F0"/>
+  <rect x="1250" y="450" width="200" height="300" fill="#E2E8F0"/>
+  <rect x="860" y="350" width="200" height="100" fill="#C53030"/>
+  <text x="960" y="420" font-family="Arial, sans-serif" font-size="32" fill="#0D8A8A" text-anchor="middle" font-weight="bold">AFHAD</text>
+  <rect x="0" y="850" width="1920" height="230" fill="#1A202C"/>
+</svg>
